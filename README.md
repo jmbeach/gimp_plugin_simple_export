@@ -1,6 +1,6 @@
 # Simple Export Plugin
 
-The **Simple Export Plugin** is a GIMP plugin designed to simplify the process of exporting images. Currently, it only supports exporting as JPG. It uses default settings and avoids any dialogs, making the export process quick and efficient.
+The **Simple Export Plugin** is a GIMP plugin that simplifies the process of exporting images. Currently, it only supports exporting as JPG. It uses default settings and avoids any dialogs, making the export process quick and efficient.
 
 ## Features
 
@@ -23,6 +23,6 @@ The **Simple Export Plugin** is a GIMP plugin designed to simplify the process o
 1. Open an image in GIMP.
 2. Navigate to **File > Simple Export > Simple Export JPG**.
 3. The plugin will export the image as a JPG file:
-   - If no file destination is specified, it will use the project directory and the active layer's name.
+   - It will use the project directory and the active layer's name.
    - The quality is set to 100%.
 
